@@ -5,7 +5,6 @@ const vs = document.getElementById('vs');
 let playerScore = 0;
 let c = 0;
 function playGame(playerChoice) {
-    c++;
     const computerChoice = choices[Math.floor(Math.random() * choices.length)];
     vs.textContent = `${playerChoice}VS${computerChoice}`;
     if (playerChoice === computerChoice) {
@@ -17,6 +16,7 @@ function playGame(playerChoice) {
     }
     else {
         result.textContent = "Computer wins!";
+    c++;
     }
     score.textContent = `${playerScore}/${c}`;
 }
